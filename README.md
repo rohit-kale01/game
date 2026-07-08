@@ -1,2 +1,2 @@
 # game
-This game create using js
+This game create using js.
